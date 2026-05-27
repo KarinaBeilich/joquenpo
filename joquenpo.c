@@ -1,25 +1,24 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h> // para atualizar a semente
-#include <locale.h>
+
 
 
 int main()
 {
-    
 		
 		int jogador,computador,jogarNovamente;
 		
 	do {
 	
 		do {
-            printf("___________JOQUENPÔ_____________\n\n");
+            printf("___________JOQUENPO_____________\n\n");
             printf("\t1. PEDRA\n");
             printf("\t2. PAPEL\n");
             printf("\t3. TESOURA\n");
             printf("________________________\n\n");
 
-            printf("Digite a opção desejada: ");
+            printf("Digite a opcao desejada: ");
             if (scanf("%d", &jogador) != 1) {
         printf("\nErro! Voce digitou uma letra ou caractere invalido.\n");
         
@@ -81,7 +80,7 @@ int main()
         // PERGUNTA AO USUÁRIO
     
         printf("\n-------------------------------\n");
-        printf("Deseja jogar de novo? (1 para Sim / 0 para Não): ");
+        printf("Deseja jogar de novo? (1 para Sim / 0 para Nao): ");
         scanf("%d",&jogarNovamente);
         printf("\n-------------------------------\n");
 
