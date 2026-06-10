@@ -24,7 +24,6 @@ Para construir o jogo rodando direto no terminal, foram utilizados conceitos fun
 - **Menu Interativo:** Escolha simples via teclado (ex: 1 para Pedra, 2 para Papel, 3 para Tesoura).
 - **Adversário Virtual:** O computador gera uma jogada aleatória a cada rodada.
 - **Validação Imediata:** O sistema processa as regras clássicas e exibe na tela quem ganhou ou se houve empate.
-
 ---
 
 ## 🛠️ Como visualizar e executar
